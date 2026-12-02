@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Kiwi Labs — jeux indépendants, faits avec soin.">
+<title>Kiwi Labs</title>
+<style>
+:root{color-scheme:dark;--bg:#101820;--panel:#172630;--mint:#b6efc5;--cream:#f6f1df;--muted:#b7c8c0}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 70% 0,#294b46 0,transparent 45%),var(--bg);color:var(--cream);font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{width:min(900px,92vw);margin:8vh auto;padding:clamp(24px,6vw,64px);background:#172630eF;border:1px solid #54766b;border-radius:26px;box-shadow:0 24px 80px #0006}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid #54766b;padding-bottom:24px}
+.brand{font-size:clamp(30px,6vw,48px);font-weight:800;letter-spacing:-.04em;color:var(--mint)}.tag{color:var(--muted);margin:2px 0}
+button{background:#203a35;color:var(--cream);border:1px solid #8fcba5;border-radius:12px;padding:10px 16px;font-weight:700;font-size:16px;cursor:pointer}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:36px 0 14px}p{max-width:65ch;color:#e3e7d9}
+a{color:var(--mint);text-underline-offset:4px}section{margin-top:32px;padding:24px;background:#101b22;border-radius:18px}footer{margin-top:32px;color:var(--muted);font-size:14px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<header><div><div class="brand">Kiwi Labs</div><p class="tag" id="tagline">Des jeux indépendants, faits avec soin.</p></div><button id="lang" type="button" aria-label="Switch language">Tiếng Việt</button></header>
+<div id="fr" lang="fr"><h1>Des jeux chaleureux, des idées fraîches.</h1><p>Kiwi Labs imagine et développe des jeux indépendants accessibles, ludiques et inspirés par les cultures du monde.</p><section><h2>Bánh Mì War</h2><p>Un jeu de gestion de restaurant inspiré des rues animées du Vietnam.</p><p><a href="https://benoitcousin.github.io/banh-mi-war-confidentialite/">Politique de confidentialité de Bánh Mì War</a></p></section><footer>Kiwi Labs · Création indépendante</footer></div>
+<div id="vi" lang="vi" hidden><h1>Trò chơi ấm áp, ý tưởng tươi mới.</h1><p>Kiwi Labs sáng tạo và phát triển những trò chơi độc lập dễ tiếp cận, thú vị và lấy cảm hứng từ các nền văn hóa trên thế giới.</p><section><h2>Bánh Mì War</h2><p>Trò chơi quản lý nhà hàng lấy cảm hứng từ những con phố sôi động của Việt Nam.</p><p><a href="https://benoitcousin.github.io/banh-mi-war-confidentialite/">Chính sách quyền riêng tư của Bánh Mì War</a></p></section><footer>Kiwi Labs · Nhà phát triển độc lập</footer></div>
+</main><script>
+const b=document.getElementById('lang'),fr=document.getElementById('fr'),vi=document.getElementById('vi'),tag=document.getElementById('tagline');
+b.addEventListener('click',()=>{const v=vi.hidden;vi.hidden=!v;fr.hidden=v;document.documentElement.lang=v?'vi':'fr';b.textContent=v?'Français':'Tiếng Việt';b.setAttribute('aria-label',v?'Chuyển sang tiếng Pháp':'Switch to French');tag.textContent=v?'Trò chơi độc lập, được tạo bằng sự tận tâm.':'Des jeux indépendants, faits avec soin.'});
+</script></body></html>
